@@ -1,0 +1,86 @@
+{
+  "provenance": "synthetic fault-injection scenario",
+  "counters": {
+    "received": 25,
+    "invalid_packet": 1,
+    "missing_packets": 3,
+    "sequence_gap": 2,
+    "duplicate_or_reordered": 1,
+    "health_limit": 1,
+    "operator_hold": 1,
+    "heartbeat_timeout": 1
+  },
+  "events": [
+    {
+      "time_ms": 1000,
+      "state": "NOMINAL",
+      "reason": "three_good_packets"
+    },
+    {
+      "time_ms": 1500,
+      "state": "SAFE",
+      "reason": "invalid_packet"
+    },
+    {
+      "time_ms": 2000,
+      "state": "SAFE",
+      "reason": "sequence_gap"
+    },
+    {
+      "time_ms": 3500,
+      "state": "NOMINAL",
+      "reason": "three_good_packets"
+    },
+    {
+      "time_ms": 4000,
+      "state": "SAFE",
+      "reason": "sequence_gap"
+    },
+    {
+      "time_ms": 4500,
+      "state": "SAFE",
+      "reason": "duplicate_or_reordered"
+    },
+    {
+      "time_ms": 6000,
+      "state": "NOMINAL",
+      "reason": "three_good_packets"
+    },
+    {
+      "time_ms": 6500,
+      "state": "SAFE",
+      "reason": "health_limit"
+    },
+    {
+      "time_ms": 8000,
+      "state": "NOMINAL",
+      "reason": "three_good_packets"
+    },
+    {
+      "time_ms": 8500,
+      "state": "SAFE",
+      "reason": "operator_hold"
+    },
+    {
+      "time_ms": 10000,
+      "state": "SAFE",
+      "reason": "operator_release"
+    },
+    {
+      "time_ms": 11000,
+      "state": "NOMINAL",
+      "reason": "three_good_packets"
+    },
+    {
+      "time_ms": 13500,
+      "state": "SAFE",
+      "reason": "heartbeat_timeout"
+    },
+    {
+      "time_ms": 15000,
+      "state": "NOMINAL",
+      "reason": "three_good_packets"
+    }
+  ],
+  "final_state": "NOMINAL"
+}
