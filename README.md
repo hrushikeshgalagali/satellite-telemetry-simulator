@@ -29,7 +29,7 @@ MIT for this new implementation. See LICENSE.
 See TEST_RESULTS.txt for local run. The GitHub Actions verification workflow passed on the initial published implementation.
 
 ## Simulated mission evidence
-28 scenario records; 25 packets received, including one injected invalid packet, two sequence gaps, three missing packets, one duplicate/reordered packet, one health-limit violation, an operator hold and heartbeat timeout. Final simulated state recovered to NOMINAL. All 11 local unit tests passed.
+28 scenario records; 25 packets received, including one injected invalid packet, two sequence gaps, three missing packets, one duplicate/reordered packet, one health-limit violation, an operator hold and heartbeat timeout. Final simulated state recovered to NOMINAL. [Expanded GitHub Actions run](https://github.com/hrushikeshgalagali/satellite-telemetry-simulator/actions/runs/51911428735) passed all 11 tests and regenerated this fault-injection scenario with downloadable evidence.
 
 ![Synthetic mission supervisor](evidence/mission.png)
 
